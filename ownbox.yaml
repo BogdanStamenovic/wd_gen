@@ -27,3 +27,6 @@ command:
   linux: .venv/bin/wd_gen
   darwin: .venv/bin/wd_gen
   windows: '.venv\Scripts\wd_gen.exe'
+
+dependencies:
+  - python
